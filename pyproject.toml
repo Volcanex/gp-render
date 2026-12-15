@@ -8,4 +8,7 @@ dependencies = [
 ]
 
 [tool.gcore]
+kind = "app"
+instance = "gp-core"
+libs = []
 depends = []
